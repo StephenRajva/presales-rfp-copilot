@@ -1,0 +1,182 @@
+{
+  "persona": "IT services / implementation partner",
+  "demo_story": "Utilisation is 61% vs a 75% target while one consultant is at 120%; show the resource heatmap and rebalancing.",
+  "people": [
+    {
+      "name": "Project 1",
+      "role": "Project Manager",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "Consultant 2",
+      "role": "Consultant",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "Developer 3",
+      "role": "Developer",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "Project 4",
+      "role": "Project Manager",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "Consultant 5",
+      "role": "Consultant",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "Developer 6",
+      "role": "Developer",
+      "capacity_hrs_week": 40
+    }
+  ],
+  "projects": [
+    {
+      "customer": "Halden Manufacturing",
+      "phases": [
+        {
+          "phase": "Discovery",
+          "start": "2027-01-03",
+          "due": "2027-01-07",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Design",
+          "start": "2027-01-07",
+          "due": "2027-01-14",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Build",
+          "start": "2027-01-14",
+          "due": "2027-01-18",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "UAT",
+          "start": "2027-01-18",
+          "due": "2027-01-28",
+          "status": "in_progress",
+          "customer_task": true
+        },
+        {
+          "phase": "Cutover",
+          "start": "2027-01-28",
+          "due": "2027-02-07",
+          "status": "not_started",
+          "customer_task": false
+        },
+        {
+          "phase": "Support",
+          "start": "2027-02-07",
+          "due": "2027-02-17",
+          "status": "not_started",
+          "customer_task": false
+        }
+      ],
+      "health": "on_track"
+    },
+    {
+      "customer": "Verity Bank",
+      "phases": [
+        {
+          "phase": "Discovery",
+          "start": "2026-12-18",
+          "due": "2026-12-24",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Design",
+          "start": "2026-12-24",
+          "due": "2026-12-28",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Build",
+          "start": "2026-12-28",
+          "due": "2027-01-07",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "UAT",
+          "start": "2027-01-07",
+          "due": "2027-01-10",
+          "status": "done",
+          "customer_task": true
+        },
+        {
+          "phase": "Cutover",
+          "start": "2027-01-10",
+          "due": "2027-01-19",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Support",
+          "start": "2027-01-19",
+          "due": "2027-01-28",
+          "status": "in_progress",
+          "customer_task": false
+        }
+      ],
+      "health": "at_risk"
+    },
+    {
+      "customer": "Orchid Pharma",
+      "phases": [
+        {
+          "phase": "Discovery",
+          "start": "2027-01-11",
+          "due": "2027-01-21",
+          "status": "in_progress",
+          "customer_task": false
+        },
+        {
+          "phase": "Design",
+          "start": "2027-01-21",
+          "due": "2027-01-28",
+          "status": "not_started",
+          "customer_task": false
+        },
+        {
+          "phase": "Build",
+          "start": "2027-01-28",
+          "due": "2027-02-03",
+          "status": "not_started",
+          "customer_task": false
+        },
+        {
+          "phase": "UAT",
+          "start": "2027-02-03",
+          "due": "2027-02-07",
+          "status": "not_started",
+          "customer_task": true
+        },
+        {
+          "phase": "Cutover",
+          "start": "2027-02-07",
+          "due": "2027-02-15",
+          "status": "not_started",
+          "customer_task": false
+        },
+        {
+          "phase": "Support",
+          "start": "2027-02-15",
+          "due": "2027-02-18",
+          "status": "not_started",
+          "customer_task": false
+        }
+      ],
+      "health": "on_track"
+    }
+  ]
+}

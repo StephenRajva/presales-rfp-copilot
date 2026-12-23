@@ -1,0 +1,24 @@
+Subject: Recap and next steps: Verity Bank (IT services partner evaluation)
+
+Hi Priya,
+
+Thank you for the time today. Here is what we heard and what happens next.
+
+What you told us:
+- Project status lives in 40 spreadsheets, weekly status takes a day
+- Consultants over-allocated while others sit on bench
+
+Must-haves for the evaluation:
+- SSO with Azure AD
+- Jira sync for build-phase tasks
+- EU data hosting
+
+Next steps:
+- Share SOC 2 report under NDA (owner: Stephen, by Fri 15 Jan)
+- Set up POC sandbox with their 3 project templates (owner: Stephen, by Wed 20 Jan)
+- Send list of 5 pilot projects and template spreadsheets (owner: Sam, by Mon 18 Jan)
+
+Please reply if we missed anything.
+
+Best regards,
+Stephen, Presales

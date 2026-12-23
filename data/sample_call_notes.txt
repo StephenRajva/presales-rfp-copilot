@@ -1,0 +1,10 @@
+company: Verity Bank (IT services partner evaluation)
+attendees: Priya (Director, Delivery), Sam (PMO lead)
+pain: project status lives in 40 spreadsheets, weekly status takes a day
+pain: consultants over-allocated while others sit on bench
+req: SSO with Azure AD
+req: Jira sync for build-phase tasks
+req: EU data hosting
+ai: share SOC 2 report under NDA (Stephen, Fri 15 Jan)
+ai: set up POC sandbox with their 3 project templates (Stephen, Wed 20 Jan)
+ai: send list of 5 pilot projects and template spreadsheets (Sam, Mon 18 Jan)

@@ -1,0 +1,13 @@
+{
+  "questions": 40,
+  "answerable": 32,
+  "unanswerable": 8,
+  "retrieval_hit_at_1": 1.0,
+  "answered_with_wrong_source": 0,
+  "unanswerable_correctly_sent_to_sme": "6/8",
+  "answerable_wrongly_sent_to_sme": 0,
+  "unanswerable_auto_drafted": 0,
+  "auto_drafted": 30,
+  "needs_review": 4,
+  "needs_sme": 6
+}

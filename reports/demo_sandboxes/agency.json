@@ -1,0 +1,161 @@
+{
+  "persona": "Marketing / creative agency",
+  "demo_story": "A fixed-fee project is over budget; show time vs budget, change orders and margin reporting.",
+  "people": [
+    {
+      "name": "Account 1",
+      "role": "Account Lead",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "Designer 2",
+      "role": "Designer",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "Copywriter 3",
+      "role": "Copywriter",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "Account 4",
+      "role": "Account Lead",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "Designer 5",
+      "role": "Designer",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "Copywriter 6",
+      "role": "Copywriter",
+      "capacity_hrs_week": 40
+    }
+  ],
+  "projects": [
+    {
+      "customer": "Fable Foods",
+      "phases": [
+        {
+          "phase": "Brief",
+          "start": "2027-01-03",
+          "due": "2027-01-07",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Concepts",
+          "start": "2027-01-07",
+          "due": "2027-01-14",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Production",
+          "start": "2027-01-14",
+          "due": "2027-01-18",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Review",
+          "start": "2027-01-18",
+          "due": "2027-01-28",
+          "status": "in_progress",
+          "customer_task": true
+        },
+        {
+          "phase": "Launch",
+          "start": "2027-01-28",
+          "due": "2027-02-07",
+          "status": "not_started",
+          "customer_task": false
+        }
+      ],
+      "health": "at_risk"
+    },
+    {
+      "customer": "Ardent Fitness",
+      "phases": [
+        {
+          "phase": "Brief",
+          "start": "2026-12-18",
+          "due": "2026-12-24",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Concepts",
+          "start": "2026-12-24",
+          "due": "2026-12-28",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Production",
+          "start": "2026-12-28",
+          "due": "2027-01-07",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Review",
+          "start": "2027-01-07",
+          "due": "2027-01-10",
+          "status": "done",
+          "customer_task": true
+        },
+        {
+          "phase": "Launch",
+          "start": "2027-01-10",
+          "due": "2027-01-19",
+          "status": "done",
+          "customer_task": false
+        }
+      ],
+      "health": "at_risk"
+    },
+    {
+      "customer": "Kite Travel",
+      "phases": [
+        {
+          "phase": "Brief",
+          "start": "2026-12-04",
+          "due": "2026-12-07",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Concepts",
+          "start": "2026-12-07",
+          "due": "2026-12-17",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Production",
+          "start": "2026-12-17",
+          "due": "2026-12-24",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Review",
+          "start": "2026-12-24",
+          "due": "2026-12-30",
+          "status": "done",
+          "customer_task": true
+        },
+        {
+          "phase": "Launch",
+          "start": "2026-12-30",
+          "due": "2027-01-03",
+          "status": "done",
+          "customer_task": false
+        }
+      ],
+      "health": "at_risk"
+    }
+  ]
+}

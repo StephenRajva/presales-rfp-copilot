@@ -1,0 +1,41 @@
+qid,question,expected_source,answerable
+Q01,Do you have a SOC 2 Type II report?,S-01,yes
+Q02,Is customer data encrypted at rest? Which algorithm?,S-02,yes
+Q03,What TLS version is used for data in transit?,S-02,yes
+Q04,Do you support SAML single sign-on with Okta?,S-03,yes
+Q05,Is SCIM user provisioning supported?,S-03,yes
+Q06,Is multi-factor authentication available?,S-03,yes
+Q07,How often are backups taken and how long are they kept?,S-05,yes
+Q08,What are your RPO and RTO?,S-05,yes
+Q09,How often do you perform third-party penetration testing?,S-06,yes
+Q10,What is your remediation timeline for critical vulnerabilities?,S-06,yes
+Q11,How is customer data deleted after contract termination?,S-07,yes
+Q12,Will you sign a DPA with standard contractual clauses?,S-08,yes
+Q13,Do you publish a list of sub-processors?,S-08,yes
+Q14,How long are audit logs retained?,S-09,yes
+Q15,How quickly will you notify us of a security breach?,S-10,yes
+Q16,Can the platform be deployed on-premises in our data centre?,P-09,yes
+Q17,Can we choose EU data residency?,P-09,yes
+Q18,Which cloud provider hosts the platform?,S-05,yes
+Q19,Does the product integrate with Salesforce?,P-08,yes
+Q20,Can tasks sync with Jira?,P-08,yes
+Q21,Is there a public REST API and webhooks?,P-08,yes
+Q22,Which accounting systems can receive invoices?,P-05,yes
+Q23,"What billing models are supported (fixed fee, T&M, milestones)?",P-05,yes
+Q24,Do customers need a paid licence to access the customer portal?,P-03,yes
+Q25,Can we create reusable project templates with dependencies?,P-02,yes
+Q26,How does resource capacity planning work?,P-04,yes
+Q27,Is customer data used to train AI models?,P-07,yes
+Q28,What can the AI agents do?,P-07,yes
+Q29,Is there a mobile app for time entry?,P-10,yes
+Q30,How long does a typical implementation take?,P-11,yes
+Q31,What support hours and uptime SLA do you offer?,P-12,yes
+Q32,Is the platform ISO 27001 certified?,S-01,yes
+Q33,Do you hold FedRAMP authorization?,,no
+Q34,Is the product HIPAA compliant and will you sign a BAA?,,no
+Q35,What is the price per user per month?,,no
+Q36,Do you support data residency in India?,,no
+Q37,Can we bring our own encryption keys (BYOK)?,,no
+Q38,Do you have a bug bounty programme?,,no
+Q39,What is your company's annual revenue?,,no
+Q40,Does the AI agent support voice commands?,,no

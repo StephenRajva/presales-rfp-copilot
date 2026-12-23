@@ -1,0 +1,182 @@
+{
+  "persona": "Mid-market SaaS onboarding team",
+  "demo_story": "Time to value is slipping on two accounts because customer tasks are overdue; show the portal nudges and the at-risk agent.",
+  "people": [
+    {
+      "name": "Onboarding 1",
+      "role": "Onboarding Manager",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "Solutions 2",
+      "role": "Solutions Engineer",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "CSM 3",
+      "role": "CSM",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "Onboarding 4",
+      "role": "Onboarding Manager",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "Solutions 5",
+      "role": "Solutions Engineer",
+      "capacity_hrs_week": 40
+    },
+    {
+      "name": "CSM 6",
+      "role": "CSM",
+      "capacity_hrs_week": 40
+    }
+  ],
+  "projects": [
+    {
+      "customer": "Northwind Logistics",
+      "phases": [
+        {
+          "phase": "Kickoff",
+          "start": "2027-01-03",
+          "due": "2027-01-07",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Technical setup",
+          "start": "2027-01-07",
+          "due": "2027-01-14",
+          "status": "done",
+          "customer_task": true
+        },
+        {
+          "phase": "Data migration",
+          "start": "2027-01-14",
+          "due": "2027-01-18",
+          "status": "done",
+          "customer_task": true
+        },
+        {
+          "phase": "Training",
+          "start": "2027-01-18",
+          "due": "2027-01-28",
+          "status": "in_progress",
+          "customer_task": false
+        },
+        {
+          "phase": "Go-live",
+          "start": "2027-01-28",
+          "due": "2027-02-07",
+          "status": "not_started",
+          "customer_task": false
+        },
+        {
+          "phase": "Hypercare",
+          "start": "2027-02-07",
+          "due": "2027-02-17",
+          "status": "not_started",
+          "customer_task": false
+        }
+      ],
+      "health": "on_track"
+    },
+    {
+      "customer": "Bluepeak Retail",
+      "phases": [
+        {
+          "phase": "Kickoff",
+          "start": "2026-12-18",
+          "due": "2026-12-24",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Technical setup",
+          "start": "2026-12-24",
+          "due": "2026-12-28",
+          "status": "done",
+          "customer_task": true
+        },
+        {
+          "phase": "Data migration",
+          "start": "2026-12-28",
+          "due": "2027-01-07",
+          "status": "done",
+          "customer_task": true
+        },
+        {
+          "phase": "Training",
+          "start": "2027-01-07",
+          "due": "2027-01-10",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Go-live",
+          "start": "2027-01-10",
+          "due": "2027-01-19",
+          "status": "done",
+          "customer_task": false
+        },
+        {
+          "phase": "Hypercare",
+          "start": "2027-01-19",
+          "due": "2027-01-28",
+          "status": "in_progress",
+          "customer_task": false
+        }
+      ],
+      "health": "at_risk"
+    },
+    {
+      "customer": "Corvid Health",
+      "phases": [
+        {
+          "phase": "Kickoff",
+          "start": "2027-01-11",
+          "due": "2027-01-21",
+          "status": "in_progress",
+          "customer_task": false
+        },
+        {
+          "phase": "Technical setup",
+          "start": "2027-01-21",
+          "due": "2027-01-28",
+          "status": "not_started",
+          "customer_task": true
+        },
+        {
+          "phase": "Data migration",
+          "start": "2027-01-28",
+          "due": "2027-02-03",
+          "status": "not_started",
+          "customer_task": true
+        },
+        {
+          "phase": "Training",
+          "start": "2027-02-03",
+          "due": "2027-02-07",
+          "status": "not_started",
+          "customer_task": false
+        },
+        {
+          "phase": "Go-live",
+          "start": "2027-02-07",
+          "due": "2027-02-15",
+          "status": "not_started",
+          "customer_task": false
+        },
+        {
+          "phase": "Hypercare",
+          "start": "2027-02-15",
+          "due": "2027-02-18",
+          "status": "not_started",
+          "customer_task": false
+        }
+      ],
+      "health": "on_track"
+    }
+  ]
+}
